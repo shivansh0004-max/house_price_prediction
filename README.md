@@ -18,10 +18,6 @@ The goal of this project is to develop a model that can accurately predict the p
 
 This project was a great learning experience for me. I learned a lot about the entire machine learning pipeline, from data collection and preprocessing to model building and deployment. I also overcame some new challenges, such as dealing with imbalanced data and improving model interpretability.
 
-**Call to Action**
-
-I would love to hear your feedback on my project! Please feel free to leave a comment below or reach out to me directly. You can also find the live web application at [https://lnkd.in/dgFJTi-G](https://lnkd.in/dgFJTi-G).
-
 **Technical Stack**
 
 * Python
